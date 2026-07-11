@@ -1,0 +1,5 @@
+# Umbrella repo — code lives in the submodules, keep this tree clean.
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/

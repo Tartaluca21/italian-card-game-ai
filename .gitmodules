@@ -1,0 +1,6 @@
+[submodule "scopa"]
+	path = scopa
+	url = https://github.com/Tartaluca21/scopa-engine.git
+[submodule "briscola"]
+	path = briscola
+	url = https://github.com/Tartaluca21/briscola-engine-ai.git
